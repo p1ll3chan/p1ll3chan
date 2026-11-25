@@ -1,0 +1,36 @@
+{
+  "login": "p1ll3chan",
+  "hero": "P1LL3CHAN",
+  "eyebrow": "AWESOME MIX · VOL. 1",
+  "name": ["Abhijith ", "R Pillai"],
+  "about": [
+    "Mechanical Engineering student building",
+    "software for the mechanical world: solvers,",
+    "simulations and smart systems."
+  ],
+  "quote": ["“The one you fear ", "is", " the one you need.”"],
+  "galaxies": ["Programming", "Mechanical", "CAD & Design", "Tools", "Core Strengths"],
+  "tracks": 8,
+  "skip_repos": ["p1ll3chan", "skills-introduction-to-github", "Internship-Details"],
+  "skip_languages": ["Jupyter Notebook", "HTML", "CSS", "SCSS", "Dockerfile"],
+  "blurbs": {
+    "Comp_Engine": "combined FEA + CNC solver in 1D/2D/3D",
+    "Nexus": "private bridge between android and linux",
+    "Competitive-Programming-Kit": "templates and algorithms",
+    "MechVis-VR-Based-FEM_Solver": "step inside an FEA result in VR",
+    "supply-chain-intelligence": "ML risk prediction + RAG audits",
+    "my-code-sheet": "custom practice sheets for CP",
+    "my_arch_dotfiles": "linux, productivity and style",
+    "High-Throughput-Financial-Risk-Analytics-Dashboard": "kafka stream to live risk metrics",
+    "RAG-LLM-Agent-Platform": "learning RAG and agents",
+    "MIT-18.085-numerical-methods-lab": "numerical methods self-study",
+    "FEAscript": "online 1D/2D FEA for beginners",
+    "F30-II0T00": "2D structural analysis solver",
+    "PyFEA-3D": "3D finite element platform",
+    "PyFEA-2D": "2D finite element platform",
+    "cnc-optimizer-3d": "CNC machining optimisation, 3D",
+    "cnc-optimizer-2d": "CNC machining optimisation, 2D",
+    "crack-detecting-roller": "ultrasonic interior crack detection",
+    "mini-mobile-air-monitoring-system": "arduino air-quality monitor"
+  }
+}
