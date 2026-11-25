@@ -96,8 +96,7 @@ def page(w, h, css, defs, body, title):
 .in{{animation:in .5s ease-out backwards}}@keyframes in{{from{{opacity:0}}}}
 .cur{{animation:cur 1s steps(1) infinite}}@keyframes cur{{50%{{opacity:0}}}}
 .spin{{animation:spin 7s linear infinite;transform-box:fill-box;transform-origin:center}}@keyframes spin{{to{{transform:rotate(360deg)}}}}
-{css}
-@media (prefers-reduced-motion:reduce){{*{{animation:none!important}}.star{{display:none}}}}</style>
+{css}</style>
 <defs>
 <linearGradient id="ember2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="{MAROON}"/><stop offset=".45" stop-color="{EMBER}"/><stop offset="1" stop-color="{GOLD}"/></linearGradient>
 <clipPath id="card"><rect width="{w}" height="{h}" rx="14"/></clipPath>
